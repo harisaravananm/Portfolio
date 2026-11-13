@@ -1,49 +1,48 @@
+﻿# Personal Portfolio
 
-<center>
+[![Last commit](https://img.shields.io/github/last-commit/harisaravananm/Portfolio?style=for-the-badge)](https://github.com/harisaravananm/Portfolio/commits/master)
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+A React-based personal portfolio website for presenting projects, technical skills, experience, and profile information.
 
-</center>
+## Table of Contents
 
-<s some of my github projects as well as my resume and technical skills.<br/>
-
-This project was built using these technologies.
-
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Vercel
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Quick start](#quick-start)
+- [Project structure](#project-structure)
+- [License](#license)
 
 ## Features
 
-**📖 Multi-Page Layout**
+- Clear project organization for learning, experimentation, or demonstration
+- Project-specific workflows documented below
+- Reproducible local setup instructions
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+## Tech stack
 
-**📱 Fully Responsive**
+React, JavaScript, Node.js, Express, React Bootstrap, CSS, and Vercel
 
-## Getting Started
+## Quick start
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+```bash
+git clone https://github.com/harisaravananm/Portfolio.git
+cd Portfolio
+npm install
+npm start
+```
 
-## 🛠 Installation and Setup Instructions
+Open `http://localhost:3000`.
 
-1. Installation: `npm install`
+## Project structure
 
-2. In the project directory, you can run: `npm start`
+```text
+.
+|-- public/
+|-- src/
+|-- package.json
+`-- Images/
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+## License
 
-## Usage Instructions
-
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
-
+No root LICENSE file is currently included.
