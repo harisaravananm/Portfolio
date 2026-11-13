@@ -1,6 +1,8 @@
-﻿# Personal Portfolio
+# Personal Portfolio
 
-[![Last commit](https://img.shields.io/github/last-commit/harisaravananm/Portfolio?style=for-the-badge)](https://github.com/harisaravananm/Portfolio/commits/master)
+<!-- tech-version-badges -->
+![React 17.0.2](https://img.shields.io/badge/React-17.0.2-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Bootstrap 5.1.3](https://img.shields.io/badge/Bootstrap-5.1.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaScript ES6](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![Node.js 18%2B](https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<!-- /tech-version-badges -->
 
 A React-based personal portfolio website for presenting projects, technical skills, experience, and profile information.
 
